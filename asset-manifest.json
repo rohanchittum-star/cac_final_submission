@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/rohanchittum-star.github.io/cac_final_submissionnp/static/css/main.e6c13ad2.css",
+    "main.js": "/rohanchittum-star.github.io/cac_final_submissionnp/static/js/main.9c5eddc6.js",
+    "static/js/453.2d6152ba.chunk.js": "/rohanchittum-star.github.io/cac_final_submissionnp/static/js/453.2d6152ba.chunk.js",
+    "index.html": "/rohanchittum-star.github.io/cac_final_submissionnp/index.html",
+    "main.e6c13ad2.css.map": "/rohanchittum-star.github.io/cac_final_submissionnp/static/css/main.e6c13ad2.css.map",
+    "main.9c5eddc6.js.map": "/rohanchittum-star.github.io/cac_final_submissionnp/static/js/main.9c5eddc6.js.map",
+    "453.2d6152ba.chunk.js.map": "/rohanchittum-star.github.io/cac_final_submissionnp/static/js/453.2d6152ba.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.9c5eddc6.js"
+  ]
+}
